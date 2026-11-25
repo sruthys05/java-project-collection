@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # Java-Projects
 =======
-# Beginner-friendly Accounting System
+# Accounting System
 
 A simple full-stack accounting starter project with a Spring Boot API, PostgreSQL database, and React interface.
 
